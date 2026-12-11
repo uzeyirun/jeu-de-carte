@@ -1,0 +1,19 @@
+{
+  "name": "jeux-de-cartes",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SAé 3.01 — Jeux de cartes en TypeScript",
+  "scripts": {
+    "dev": "npx --no-install vite",
+    "build": "npx --no-install tsc && npx --no-install vite build",
+    "test": "npx --no-install vitest run",
+    "test:watch": "npx --no-install vitest",
+    "preview": "npx --no-install vite preview"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1",
+    "typescript": "~5.8.3",
+    "vite": "^8.0.16",
+    "vitest": "^4.1.8"
+  }
+}
