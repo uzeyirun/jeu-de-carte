@@ -3,6 +3,10 @@
 Application web de jeux de cartes développée en **TypeScript** dans le cadre de la **SAÉ 3.01** du BUT Informatique (Université de Lorraine).
 Trois jeux sont jouables dans le navigateur contre l'ordinateur : la **Bataille**, la **Belote** et le **Tarot**.
 
+**▶ [Jouer en ligne](https://uzeyirun.github.io/jeu-de-carte/)**
+
+[![Tests et mise en ligne](https://github.com/uzeyirun/jeu-de-carte/actions/workflows/deploy.yml/badge.svg)](https://github.com/uzeyirun/jeu-de-carte/actions/workflows/deploy.yml)
+
 Projet réalisé en binôme (BUT Informatique, 2e année).
 
 ## Fonctionnalités
@@ -26,6 +30,8 @@ Projet réalisé en binôme (BUT Informatique, 2e année).
 
 - `src/__tests__/belote.test.ts` : calcul des points, comparaison des cartes, obligations de jeu (12 tests).
 - `src/__tests__/models.test.ts` : création des paquets et algorithmes de tri (6 tests).
+
+À chaque modification, GitHub Actions relance les tests, compile le projet et met à jour la version en ligne (`.github/workflows/deploy.yml`).
 
 ## Technologies
 
